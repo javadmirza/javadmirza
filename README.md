@@ -1,25 +1,25 @@
-# Javad Mirzaalizadeh (Javad Mirza)
+### From Architecture to Production
 
-**Full-Stack Software Engineer**
+I'm **Javad Mirzaalizadeh (Javad Mirza)** — a **Full-Stack Software Engineer** working across software development, system architecture, and web engineering.
 
-Focused on software architecture, frontend & backend engineering, API design, database systems, and deployment automation.
+I focus on turning complex product requirements into reliable, scalable systems. From designing backend APIs and data models to engineering high-performance frontend applications and automating deployments, I work across the full lifecycle of web software.
 
-## Current Roles
-- **Technical Lead** — [@PolarisAICompany](https://github.com/PolarisAICompany)
-- **Software Systems & CI/CD** — Khoy Municipality
+Over the years, I've taken on roles across product engineering, technical leadership, and tech writing:
 
-## Core Stack
-- **Frontend:** React, Next.js, TypeScript
-- **Backend:** Node.js, NestJS, Express, PHP
-- **Data & Caching:** MySQL, PostgreSQL, MongoDB, Redis, GraphQL
-- **Infrastructure:** Docker, Linux, Nginx, Phusion Passenger, CI/CD
+- **Technical Lead at [@PolarisAICompany](https://github.com/PolarisAICompany)** — leading architecture and full-stack development for enterprise financial and e-commerce platforms (`MirzaOS`, `MirzaKala`).
+- **Software Systems & CI/CD at Khoy Municipality** — architecting and maintaining civic e-services and municipal web platforms (`app.khoy.ir`).
+- **Full-Stack Software Engineer** — building cross-border logistics and production web applications (`Kargopax`, custom Node.js, React, Next.js, and PHP systems).
+- **Tech Author at GadgetNews** — writing hardware, software, and consumer technology analysis for one of Iran's leading tech publications.
 
-## Selected Systems
-- **Polaris Financial Platform (MirzaOS)** — Enterprise financial analytics & asset tracking (`app.polarisaico.ir`)
-- **Kargopax** — Cross-border shipping & logistics platform (`kargopax.com`)
-- **Khoy Smart City** — Municipal e-services web platform (`app.khoy.ir`)
+---
 
-## Links
-- **Website:** [themirza.ir](https://themirza.ir)
-- **LinkedIn:** [linkedin.com/in/javadmirzaalizadeh](https://www.linkedin.com/in/javadmirzaalizadeh/)
-- **Email:** hello@themirza.ir
+**Core Stack**
+
+`React` · `Next.js` · `TypeScript` · `Node.js` · `NestJS` · `Express` · `PHP` · `MySQL` · `PostgreSQL` · `MongoDB` · `Redis` · `GraphQL` · `Docker` · `Linux` · `CI/CD`
+
+---
+
+[![Website](https://img.shields.io/badge/WEBSITE-themirza.ir-111827?style=for-the-badge)](https://themirza.ir)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javadmirzaalizadeh/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/themirza.dev/)
+[![Email](https://img.shields.io/badge/EMAIL-hello%40themirza.ir-059669?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@themirza.ir)
